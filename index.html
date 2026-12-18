@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fátima Transportes - Horários</title>
+<style>
+body{font-family:system-ui;margin:0;background:#f3f4f6}
+header{background:#0a0a0a;color:#fff;padding:28px 16px;text-align:center;position:relative}
+header h1{margin:0;font-size:32px}
+header p{color:#22c55e}
+.btn{display:inline-block;margin:8px 0;padding:13px 20px;border-radius:999px;background:#22c55e;color:#000;font-weight:700;font-size:16px;text-align:center;text-decoration:none}
+.pdf{display:inline-block;margin:6px 6px 0 0;padding:10px 14px;border-radius:999px;background:#0a0a0a;color:#fff;font-weight:700;text-decoration:none}
+.contato{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:12px;padding:12px;margin-top:12px}
+.contato b{color:#166534}
+.wrap{max-width:900px;margin:auto;padding:16px}
+.card{background:#fff;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+input{width:100%;padding:12px;border-radius:12px;border:1px solid #ddd;box-sizing:border-box}
+#sem-resultado{display:none;background:#fff;border-radius:16px;padding:16px;margin:12px 0;text-align:center;font-weight:700}
+#botao-secreto{position:absolute;top:0;left:0;width:100%;height:22px;background:transparent;border:none;opacity:0;cursor:default}
+#popup-numero{display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:#000;padding:36px 44px;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.4);z-index:9999;text-align:center}
+#fundo-popup{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.3);z-index:9998}
+#moldura-numero{width:180px;height:36px;overflow:hidden;margin:auto}
+#numero-imagem{height:36px;margin-left:-104px}
+.aviso{background:#fef9c3;border:1px solid #facc15;border-radius:12px;padding:12px;text-align:center;font-weight:700;margin:12px 0}
+</style>
+</head>
+<body>
+<header>
+<button id="botao-secreto" aria-label=" "></button>
+<h1>FÁTIMA TRANSPORTES</h1>
+<p>Horários • Itinerários • Linhas</p>
+</header>
+<div class="wrap">
+<div class="aviso">👇 Escolha sua cidade abaixo e fale no WhatsApp da sua cidade para dúvidas sobre trajeto, horário e itinerário</div>
+<input id="busca" placeholder="Buscar: Taquari, Triunfo, Nova Santa Rita, Esteio...">
+<div id="sem-resultado">Nenhum resultado encontrado.</div>
+<div class="card" data-busca="taquari daer"><h2>Taquari - DAER</h2>
+<a class="pdf" style="background:#22c55e;color:#000" href="taquari-daer.pdf" target="_blank">Ver horários no site</a>
+<a class="pdf" href="taquari-daer.pdf" download>Baixar horários em PDF - Taquari</a>
+<div class="contato"><b>Taquari - Horários, Itinerários, Reclamações e Sugestões - Contato para tirar dúvidas via WhatsApp no botão abaixo</b><br>
+<a class="btn" href="https://wa.me/5551999100995">WhatsApp Taquari</a><br>
+Fone: <a href="tel:+555136531755">(51) 3653-1755</a> ou <a href="tel:+5551999100995">(51) 99910-0995</a>
+</div>
+</div>
+<div class="card" data-busca="triunfo metropolitanas"><h2>Triunfo - Metropolitanas</h2>
+<a class="pdf" style="background:#22c55e;color:#000" href="triunfo-metropolitanas.pdf" target="_blank">Ver horários no site</a>
+<a class="pdf" href="triunfo-metropolitanas.pdf" download>Baixar horários em PDF - Triunfo Metropolitanas</a>
+<div class="contato"><b>Triunfo - Horários, Itinerários, Reclamações e Sugestões - Contato para tirar dúvidas via WhatsApp no botão abaixo</b><br>
+<a class="btn" href="https://wa.me/5551999106035">WhatsApp Triunfo</a><br>
+Fone: <a href="tel:+555139988403">(51) 3998-8403</a> ou <a href="tel:+5551999106035">(51) 99910-6035</a><br>
+E-mail: <a href="mailto:filialtriunfo@empresafatima.com.br">filialtriunfo@empresafatima.com.br</a>
+</div>
+</div>
+<div class="card" data-busca="triunfo municipais"><h2>Triunfo - Municipais</h2>
+<a class="pdf" style="background:#22c55e;color:#000" href="triunfo-municipais.pdf" target="_blank">Ver horários no site</a>
+<a class="pdf" href="triunfo-municipais.pdf" download>Baixar horários em PDF - Triunfo Municipais</a>
+<div class="contato"><b>Triunfo - Horários, Itinerários, Reclamações e Sugestões - Contato para tirar dúvidas via WhatsApp no botão abaixo</b><br>
+<a class="btn" href="https://wa.me/5551999106035">WhatsApp Triunfo</a><br>
+Fone: <a href="tel:+555139988403">(51) 3998-8403</a> ou <a href="tel:+5551999106035">(51) 99910-6035</a><br>
+E-mail: <a href="mailto:filialtriunfo@empresafatima.com.br">filialtriunfo@empresafatima.com.br</a>
+</div>
+</div>
+<div class="card" data-busca="nova santa rita nsr intermunicipais"><h2>Nova Santa Rita - Intermunicipais</h2>
+<a class="pdf" style="background:#22c55e;color:#000" href="nova-santa-rita-intermunicipais.pdf" target="_blank">Ver horários no site</a>
+<a class="pdf" href="nova-santa-rita-intermunicipais.pdf" download>Baixar horários em PDF - NSR Intermunicipais</a>
+<div class="contato"><b>Nova Santa Rita - Horários, Itinerários, Reclamações e Sugestões - Contato para tirar dúvidas via WhatsApp no botão abaixo</b><br>
+<a class="btn" href="https://wa.me/5551981928792">WhatsApp Nova Santa Rita</a><br>
+Fone: <a href="tel:+5551981928792">(51) 98192-8792</a><br>
+E-mail: <a href="mailto:operacionalnsr@empresafatima.com.br">operacionalnsr@empresafatima.com.br</a>
+</div>
+</div>
+<div class="card" data-busca="nova santa rita nsr municipais"><h2>Nova Santa Rita - Municipais</h2>
+<a class="pdf" style="background:#22c55e;color:#000" href="nova-santa-rita-municipais.pdf" target="_blank">Ver horários no site</a>
+<a class="pdf" href="nova-santa-rita-municipais.pdf" download>Baixar horários em PDF - NSR Municipais</a>
+<div class="contato"><b>Nova Santa Rita - Horários, Itinerários, Reclamações e Sugestões - Contato para tirar dúvidas via WhatsApp no botão abaixo</b><br>
+<a class="btn" href="https://wa.me/5551981928792">WhatsApp Nova Santa Rita</a><br>
+Fone: <a href="tel:+5551981928792">(51) 98192-8792</a><br>
+E-mail: <a href="mailto:operacionalnsr@empresafatima.com.br">operacionalnsr@empresafatima.com.br</a>
+</div>
+</div>
+<div class="card" data-busca="esteio metropolitana"><h2>Esteio - Metropolitana</h2>
+<a class="pdf" style="background:#22c55e;color:#000" href="esteio-metropolitanas.pdf" target="_blank">Ver horários no site</a>
+<a class="pdf" href="esteio-metropolitanas.pdf" download>Baixar horários em PDF - Esteio</a>
+<div class="contato"><b>Esteio - Horários, Itinerários, Reclamações e Sugestões - Contato para tirar dúvidas via WhatsApp no botão abaixo</b><br>
+<a class="btn" href="https://wa.me/555194636136">WhatsApp Esteio</a><br>
+Fone: <a href="tel:+555130338239">(51) 3033-8239</a><br>
+E-mail: <a href="mailto:comercial@empresafatima.com.br">comercial@empresafatima.com.br</a>
+</div>
+</div>
+</div>
+<div id="fundo-popup"></div>
+<div id="popup-numero"><div id="moldura-numero"><img id="numero-imagem" src="https://api.visitorbadge.io/api/combined?path=fatima-horarios-v2&labelColor=%230a0a0a&countColor=%23000000" alt=""></div></div>
+<script>
+function limpar(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();}
+function casa(texto,termo){
+  if(!termo) return true;
+  var busca=termo.split(" ");
+  var tokens=texto.split(" ");
+  return busca.every(function(p){
+    if(tokens.some(function(t){return t.indexOf(p)===0;})) return true;
+    for(var i=0;i<tokens.length;i++){
+      var junto="";
+      for(var j=i;j<tokens.length;j++){
+        junto+=tokens[j];
+        if(junto===p) return true;
+        if(junto.length>p.length) break;
+      }
+    }
+    return false;
+  });
+}
+var campo=document.getElementById("busca");
+campo.addEventListener("input",function(){
+  var termo=limpar(campo.value);
+  var cards=document.querySelectorAll(".card");
+  var achou=false;
+  cards.forEach(function(card){
+    var texto=limpar(card.textContent + " " + (card.getAttribute("data-busca") || ""));
+    var mostra=casa(texto,termo);
+    card.style.display=mostra ? "" : "none";
+    if(mostra) achou=true;
+  });
+  document.getElementById("sem-resultado").style.display=(!achou && termo!=="") ? "block" : "none";
+});
+document.getElementById("botao-secreto").addEventListener("click", function(){
+  document.getElementById("fundo-popup").style.display="block";
+  document.getElementById("popup-numero").style.display="block";
+});
+document.getElementById("fundo-popup").addEventListener("click", function(){
+  document.getElementById("fundo-popup").style.display="none";
+  document.getElementById("popup-numero").style.display="none";
+});
+</script>
+</body>
+</html>
